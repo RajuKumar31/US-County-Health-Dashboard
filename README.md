@@ -204,3 +204,8 @@ Enables dynamic and interactive analysis across all visuals.
 This project demonstrates the end-to-end development of a Power BI dashboard, including data cleaning, modeling, DAX calculations, and interactive visualization design. It highlights the ability to turn raw data into actionable insights and build user-friendly analytical tools.
 
 ---
+👤 Author
+Raju Kumar S
+
+LinkedIn: linkedin.com/in/rajukumarsahani
+GitHub: github.com/RajuKumar31
