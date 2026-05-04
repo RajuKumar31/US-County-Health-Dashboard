@@ -2,7 +2,7 @@
 
 ## 📊 Project Overview
 
-This project presents an interactive Power BI dashboard designed to analyze and visualize health-related metrics across U.S. counties and states. The dashboard enables users to explore trends over time, compare regional performance, and identify top and bottom-performing states based on various health indicators.
+This project presents an interactive Power BI dashboard that analyzes and visualizes health-related metrics across U.S. counties and states. The dashboard enables users to explore trends over time, compare regional performance, and identify top and bottom-performing states based on various health indicators.
 
 The goal of this project is to transform raw county-level health data into meaningful insights using data modeling, DAX, and interactive visualizations.
 
@@ -207,6 +207,7 @@ This project demonstrates the end-to-end development of a Power BI dashboard, in
 ## 👤 Author
 
 **Raju Kumar S**
+
 📊 Data Analyst | Power BI Enthusiast
 
 * 🔗 LinkedIn: https://linkedin.com/in/rajukumarsahani
